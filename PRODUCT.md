@@ -18,3 +18,12 @@ A second version for people booking photo and video shoots is planned later. Kee
 ## References
 - Likes: unusual, creative sites (Homer's Radio); minimal but smart fashion-brand sites.
 - Moved away from: numbered sections, pill buttons, cards, tag chips, light grey background (v1-contact-sheet).
+
+---
+
+# Full portfolio (branch `full-site`)
+The recruiter version now lives at `/internship/`. The full site is for people booking shoots, with one page per kind of work so Romain can send a venue or a client the exact page they need. It will move to Romain's own domain.
+
+- Home: short statement, then a door to each page (title, facts, one line, three images).
+- Pages: Concerts, Comedy, Reels, Events. Each opens with the same head (title and facts left, paragraph right) and ends with a contact block written for that audience.
+- Same principles as above: work first, no invented claims, same design system (DESIGN.md).

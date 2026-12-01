@@ -3,454 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Romain Faure, communication and visual work</title>
-<meta name="description" content="Romain Faure, Communication Science master's student at the University of Amsterdam: poster shoots, client reels, live comedy films and concert photography. Looking for an internship from February 2027.">
+<title>Romain Faure, photographer and videographer in Amsterdam</title>
+<meta name="description" content="Romain Faure, photographer and videographer in Amsterdam: concert photography, stand-up comedy posters and films, event photography and short videos for brands.">
 <meta name="theme-color" content="#0E0D0C">
 <link rel="canonical" href="https://fauremedia-coder.github.io/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fauremedia-coder.github.io/">
-<meta property="og:title" content="Romain Faure, communication and visual work">
-<meta property="og:description" content="Communication Science master's student at the University of Amsterdam. Poster shoots, client reels, live comedy and concert photography. Looking for an internship from February 2027.">
+<meta property="og:title" content="Romain Faure, photographer and videographer in Amsterdam">
+<meta property="og:description" content="Romain Faure, photographer and videographer in Amsterdam: concert photography, stand-up comedy posters and films, event photography and short videos for brands.">
 <meta property="og:image" content="https://fauremedia-coder.github.io/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A photo of two comedians in a red-carpeted hallway, next to the poster it became.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-/* Archivo, hosted with the site (SIL Open Font License) */
-@font-face { font-family: "Archivo"; font-style: normal; font-display: swap; font-weight: 100 900; font-stretch: 62% 125%;
-  src: url(fonts/archivo-latin-wdth-normal.woff2) format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-@font-face { font-family: "Archivo"; font-style: normal; font-display: swap; font-weight: 100 900; font-stretch: 62% 125%;
-  src: url(fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
-/* One warm black ground for the whole page, so the photos carry the colour.
-   The amber accent only marks interaction: focus, selection, hovered links. */
-:root {
-  --bg: #0E0D0C; --raise: #181614; --text: #ECE8E1; --muted: #A29C93; --line: #2C2A27; --accent: #E9B44C;
-  --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  --pad: clamp(18px, 4vw, 48px); --max: clamp(1320px, 86vw, 1640px);
-  --ease: cubic-bezier(.16, 1, .3, 1);
-  color-scheme: dark;
-}
-* { box-sizing: border-box; }
-html { background: var(--bg); scrollbar-color: #3B3834 var(--bg); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 16.5px; line-height: 1.62;
-  letter-spacing: .004em; font-variation-settings: "wdth" 100; -webkit-font-smoothing: antialiased; caret-color: var(--accent); overflow-x: clip; }
-::selection { background: var(--accent); color: #17130B; }
-img, video { display: block; max-width: 100%; }
-a { color: inherit; text-underline-offset: .28em; text-decoration-thickness: 1px; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
-.icon { width: .82em; height: .82em; vertical-align: -.04em; margin-left: .25em; fill: none; stroke: currentColor;
-  stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transition: transform .35s var(--ease); }
-.tnum { font-variant-numeric: tabular-nums; }
-.nw { white-space: nowrap; }
-
-/* text links and buttons share one quiet style */
-.tl { display: inline-block; font: inherit; font-size: 14.5px; line-height: 1.4; color: var(--text); background: none; border: 0; padding: 4px 0; cursor: pointer;
-  text-decoration: underline; text-decoration-color: #55504A; text-underline-offset: .3em; white-space: nowrap; }
-.tl:hover { text-decoration-color: var(--accent); }
-.tl:hover .icon { transform: translate(2px, -2px); }
-
-/* header: the name stays small, the work comes first */
-header.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px 32px; align-items: baseline;
-  padding: 22px 0 clamp(22px, 3vw, 34px); font-size: 14.5px; line-height: 1.5; }
-.mark { margin: 0; font-size: 15px; font-weight: 650; line-height: 1.5; letter-spacing: 0; }
-.top-links { display: flex; gap: 4px 20px; align-items: baseline; }
-.who-btn { display: none !important; }
-.top-r { display: flex; justify-content: space-between; align-items: baseline; gap: 10px 32px; }
-.who { margin: 0; color: var(--muted); max-width: 62ch; text-wrap: pretty; }
-
-/* section heads: title and facts on the left, one short paragraph on the right */
-.sec { padding-top: clamp(96px, 12vw, 168px); }
-.sec.first { padding-top: 0; }
-.head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 10px 32px; align-items: start; margin-bottom: clamp(20px, 2.6vw, 34px); }
-.head h2 { margin: 0; font-size: clamp(26px, 2.7vw, 38px); font-weight: 620; line-height: 1.06; letter-spacing: -.02em;
-  font-variation-settings: "wdth" 104; text-wrap: balance; }
-.head .facts { margin: 8px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; }
-.head .lede { margin: 0; max-width: 62ch; text-wrap: pretty; }
-
-/* poster shoots: my photo, the poster it became, and the process note beside them */
-.pairs { container-type: inline-size; display: grid; gap: clamp(56px, 7vw, 104px); }
-.pair { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(20px, 2.4vw, 36px); align-items: start;
-  --h: min(clamp(360px, calc(100svh - 290px), 880px), calc((100cqi - 300px - 36px - 12px) / var(--sum))); }
-.duo { display: flex; gap: 12px; }
-.duo figure { margin: 0; flex: none; }
-.media { display: block; position: relative; height: var(--h); width: calc(var(--h) * var(--ar)); padding: 0; border: 0;
-  overflow: hidden; background: var(--raise); color: inherit; }
-button.media { cursor: zoom-in; }
-.media img, .media video { width: 100%; height: 100%; object-fit: cover; transition: filter .4s var(--ease); }
-.media:hover img, .media:hover video { filter: brightness(1.06); }
-.duo figcaption { margin-top: 9px; font-size: 13.5px; color: var(--muted); line-height: 1.4; }
-.duo figcaption a { display: inline-block; padding: 4px 0; color: var(--text); text-decoration-color: #55504A; }
-.duo figcaption a:hover { text-decoration-color: var(--accent); }
-.note { max-width: 46ch; padding-top: 2px; }
-.note h3 { margin: 0 0 10px; font-size: 16px; font-weight: 620; line-height: 1.35; }
-.note-body { max-height: calc(1.62em * 4); overflow: hidden; color: var(--muted); font-size: 15.5px;
-  transition: max-height .55s var(--ease); -webkit-mask-image: linear-gradient(#000 45%, transparent); mask-image: linear-gradient(#000 45%, transparent); }
-.note.open .note-body { -webkit-mask-image: none; mask-image: none; }
-.note.fits .note-body { -webkit-mask-image: none; mask-image: none; }
-.note-body p { margin: 0 0 .75em; text-wrap: pretty; }
-.note-ctl { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px; }
-.note.fits .more { display: none; }
-
-/* client reels */
-.clients { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 5vw, 72px); align-items: start; }
-.client h3 { margin: 0; font-size: clamp(19px, 1.6vw, 22px); font-weight: 620; line-height: 1.25; letter-spacing: -.01em; }
-.reels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
-.reel { display: block; text-decoration: none; }
-.reel .frame { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: var(--raise); }
-.reel .frame img, .reel .frame video { width: 100%; height: 100%; object-fit: cover; transition: filter .4s var(--ease); }
-.reel:hover .frame img, .reel:hover .frame video { filter: brightness(1.06); }
-.reel .cap { display: block; margin-top: 10px; font-size: 14.5px; line-height: 1.4; }
-.reel .t { display: block; font-weight: 600; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: .28em; transition: text-decoration-color .25s; }
-.reel:hover .t { text-decoration-color: var(--accent); }
-.reel:hover .icon { transform: translate(2px, -2px); }
-.reel .r { display: block; color: var(--muted); }
-.albums { display: grid; gap: 22px; margin-top: 34px; }
-.album-h { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; margin: 0 0 8px; font-size: 14.5px; }
-.album-h b { font-weight: 600; }
-.album-h span { color: var(--muted); }
-.strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
-.strip button { position: relative; aspect-ratio: 1; padding: 0; border: 0; background: var(--raise); cursor: zoom-in; overflow: hidden; }
-.strip img { width: 100%; height: 100%; object-fit: cover; transition: filter .4s var(--ease); }
-.strip button:hover img { filter: brightness(1.08); }
-.strip .plus { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(14,13,12,.62); font-weight: 600; font-size: 15px; }
-
-/* filming live comedy: the footage fills the screen */
-.film { position: relative; width: 100vw; margin-left: calc(50% - 50vw); min-height: 100vh; min-height: 100svh; overflow: hidden;
-  display: flex; margin-top: clamp(96px, 12vw, 168px); }
-.film > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.film::before { content: ""; position: absolute; inset: 0; z-index: 1;
-  background: linear-gradient(to bottom, var(--bg) 0, rgba(14,13,12,.55) 22%, rgba(14,13,12,.2) 48%, rgba(14,13,12,.82) 86%, var(--bg) 100%); }
-.film-in { position: relative; z-index: 2; width: 100%; max-width: var(--max); margin: 0 auto; padding: clamp(28px, 4vw, 48px) var(--pad);
-  display: flex; flex-direction: column; justify-content: space-between; gap: 48px; }
-.film .head .lede, .film .head .facts { text-shadow: 0 1px 12px rgba(0,0,0,.55); }
-.film-foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
-.clips { display: flex; gap: 12px; }
-.clips .reel { width: clamp(128px, 13vw, 176px); }
-.clips .reel .frame { aspect-ratio: 9 / 16; }
-.film-ctl { display: grid; gap: 6px; justify-items: end; text-align: right; font-size: 14.5px; color: var(--muted); }
-.film-ctl p { margin: 0; }
-.film-ctl .icon { margin: 0 .4em 0 0; }
-
-/* live music */
-.reveal-rest { max-height: 0; overflow: hidden; transition: max-height .55s var(--ease); }
-.reveal-rest .lede { margin-top: .7em; }
-.more-r { margin-top: 8px; }
-.live .head { margin-bottom: clamp(20px, 2.6vw, 34px); }
-.wall-wrap { width: 100vw; margin-left: calc(50% - 50vw); padding: 0 clamp(8px, 1.4vw, 20px); }
-.wall { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
-.shot { flex: none; width: calc(var(--ar) * 280px); height: 280px; padding: 0; border: 0; background: #000; cursor: zoom-in; overflow: hidden; }
-.shot img { width: 100%; height: 100%; object-fit: cover; transition: filter .4s var(--ease); }
-.shot:hover img { filter: brightness(1.08); }
-.live-more { margin-top: 22px; }
-
-/* contact: ends on what a recruiter needs to know */
-.contact .sign { margin: 0; max-width: 20ch; font-size: clamp(32px, 4.6vw, 66px); font-weight: 560; line-height: 1.04;
-  letter-spacing: -.028em; font-variation-settings: "wdth" 102; text-wrap: balance; }
-.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(32px, 5vw, 80px); margin-top: clamp(36px, 5vw, 64px);
-  padding-top: 22px; border-top: 1px solid var(--line); align-items: start; }
-.mail { display: inline-block; font-size: clamp(22px, 2.4vw, 32px); font-weight: 560; letter-spacing: -.012em; line-height: 1.2;
-  text-decoration: underline; text-decoration-color: #55504A; text-underline-offset: .22em; text-decoration-thickness: 1.5px; overflow-wrap: anywhere; }
-.mail:hover { text-decoration-color: var(--accent); }
-.mail-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px; }
-.mail-note { margin: 14px 0 0; color: var(--muted); font-size: 15px; max-width: 44ch; }
-.facts-list { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 24px; font-size: 15.5px; }
-.facts-list dt { color: var(--muted); }
-.facts-list dd { margin: 0; }
-.facts-list dd a { display: inline-block; padding: 3px 0; text-decoration-color: #55504A; }
-.facts-list dd a:hover { text-decoration-color: var(--accent); }
-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; margin: clamp(80px, 10vw, 140px) 0 34px; font-size: 13.5px; color: var(--muted); }
-footer details { max-width: 70ch; }
-footer summary { cursor: pointer; text-decoration: underline; text-decoration-color: #55504A; text-underline-offset: .3em; }
-footer summary:hover { text-decoration-color: var(--accent); }
-footer details p { margin: 10px 0 0; line-height: 1.55; }
-
-/* lightbox */
-.lightbox { position: fixed; inset: 0; z-index: 50; background: rgba(10,9,8,.97); display: none; align-items: center; justify-content: center; padding: 60px 16px 70px; }
-.lightbox.open { display: flex; }
-.lightbox img { max-height: 100%; max-width: 100%; width: auto; object-fit: contain; transition: opacity .3s var(--ease); }
-.lightbox img.loading { opacity: .35; }
-.lb-btn { position: absolute; font: inherit; font-size: 14.5px; color: var(--text); background: none; border: 0; padding: 10px 6px; cursor: pointer;
-  text-decoration: underline; text-decoration-color: #55504A; text-underline-offset: .3em; }
-.lb-btn:hover { text-decoration-color: var(--accent); }
-.lb-close { top: 10px; right: 14px; }
-.lb-prev { left: 14px; top: 50%; transform: translateY(-50%); }
-.lb-next { right: 14px; top: 50%; transform: translateY(-50%); }
-.lb-cap { position: absolute; bottom: 20px; left: 16px; right: 16px; text-align: center; color: var(--muted); font-size: 14px; }
-
-@media (max-width: 960px) {
-  header.top { grid-template-columns: 1fr; }
-  .top-r { flex-direction: column-reverse; align-items: flex-start; }
-  .head { grid-template-columns: 1fr; }
-  .head .lede { margin-top: 6px; }
-  .clients { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; }
-  /* on phones the photo and its poster sit side by side in a swipe row */
-  .pair { grid-template-columns: 1fr; --h: min(62svh, calc((100vw - 2 * var(--pad) - 12px) / var(--sum))); }
-  .duo { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad);
-    scroll-padding: 0 var(--pad); }
-  .duo::-webkit-scrollbar { display: none; }
-  .duo figure { scroll-snap-align: start; }
-  .duo figure:last-child { padding-right: var(--pad); }
-  .note { max-width: 62ch; }
-}
-.lede-m { display: none; }
-@media (max-width: 600px) {
-  body { font-size: 16px; }
-  /* phones: name and availability only, intro one tap away; the work comes straight after */
-  header.top { grid-template-columns: auto 1fr; column-gap: 12px; padding-bottom: 18px; }
-  .mark { white-space: nowrap; }
-  .top-r { display: contents; }
-  .top-links { grid-column: 2; grid-row: 1; flex-wrap: wrap; justify-content: flex-end; column-gap: 14px; }
-  .who-btn { display: inline-block !important; }
-  .who { grid-column: 1 / -1; grid-row: 2; display: none; }
-  header.show-who .who { display: block; }
-  .first .head .lede { display: none; }
-  .first .head { margin-bottom: 16px; }
-  .lede-m { display: block; margin: 0; }
-  .pair { --h: min(62svh, calc((100vw - 2 * var(--pad) - 28px) / .8)); }
-  .film-foot { flex-direction: column; align-items: flex-start; }
-  .film-ctl { justify-items: start; text-align: left; }
-  .strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .strip button:nth-child(n+5) { display: none; }
-  .wall { gap: 4px; }
-  .lightbox { padding-bottom: 130px; }
-  .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; }
-  .lb-cap { bottom: 64px; }
-}
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
-</style>
+<link rel="preload" href="/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to the work</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-out" viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></symbol>
-  <symbol id="i-down" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4"/></symbol>
+  <symbol id="i-right" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></symbol>
   <symbol id="i-pause" viewBox="0 0 16 16"><path d="M5.5 3.5v9M10.5 3.5v9"/></symbol>
   <symbol id="i-play" viewBox="0 0 16 16"><path d="M5 3.2v9.6L12.5 8z"/></symbol>
 </svg>
-
 <div class="wrap">
 
   <header class="top">
-    <h1 class="mark">Romain Faure</h1>
-    <div class="top-r">
-    <p class="who" id="who">Master's student in Communication Science (Persuasive Communication) at the University of Amsterdam. I direct poster shoots, make reels for an agency and a student magazine, and film live comedy.</p>
-    <div class="top-links">
-      <button class="tl who-btn" type="button" aria-expanded="false" aria-controls="who">About</button>
-      <a class="tl" href="#contact">Internship from Feb <span class="nw">2027<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></span></a>
-    </div>
-    </div>
+    <a class="mark" href="/" aria-current="page">Romain Faure</a>
+    <nav class="nav" aria-label="Pages"><a href="/concerts/">Concerts</a><a href="/comedy/">Comedy</a><a href="/reels/">Reels</a><a href="/events/">Events</a><a href="#contact">Contact</a></nav>
   </header>
 
-  <main>
-  <section class="sec first" id="posters" aria-labelledby="posters-h">
-    <div class="head">
+  <main id="main">
+  <section class="sec first" aria-labelledby="intro-h">
+    <h1 class="intro" id="intro-h">Photographer and videographer in Amsterdam.</h1>
+    <p class="intro-sub">I photograph concerts and events, shoot posters and film full shows for a stand-up comedy night, and make short videos for brands. Each page below is one kind of work.</p>
+  </section>
+
+  <div class="doors">
+    <article class="door" aria-labelledby="d-concerts">
       <div>
-        <h2 id="posters-h">Poster shoots for The JR Scheme</h2>
-        <p class="facts">Photographer and director &middot; Spring 2026 to now</p>
+        <h2 id="d-concerts"><a href="/concerts/">Concerts</a></h2>
+        <p class="facts">Live music &middot; Since 2025</p>
+        <p class="say">Low light, fast movement, and the moment a performer is fully in their own zone.</p>
+        <a class="tl" href="/concerts/">See the concert photos<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
       </div>
-      <p class="lede">The JR Scheme is a stand-up comedy night run by Jacob Stewart and Robert Kim. I shoot the photos for their posters. Each photo sits next to the poster it became, with graphics by the show's designer.</p>
-    </div>
-
-    <div class="pairs">
-      <article class="pair" style="--sum:1.466">
-        <div class="duo">
-          <figure style="--ar:.666">
-            <button class="media" type="button" data-photo="4" aria-label="View my photo large"><img src="img/jr-5.jpg" alt="In a red-carpeted corridor, one comedian hovers in shorts and a blazer above the other, who lies face down." decoding="async"></button>
-            <figcaption>My photo</figcaption>
-          </figure>
-          <figure style="--ar:.8">
-            <a class="media" href="https://www.instagram.com/p/DZw1otjICrD/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/post-ps-1.jpg" alt="Poster for the 3 July 2026 show, with graphics added by the designer." decoding="async"></a>
-            <figcaption><a href="https://www.instagram.com/p/DZw1otjICrD/" target="_blank" rel="noopener">The poster, on <span class="nw">Instagram<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></figcaption>
-          </figure>
-        </div>
-        <p class="lede lede-m">The JR Scheme is a stand-up comedy night run by Jacob Stewart and Robert Kim. I shoot the photos for their posters. Each photo sits next to the poster it became, with graphics by the show's designer.</p>
-        <div class="note">
-          <h3 class="tnum">3 July 2026 show</h3>
-          <div class="note-body" id="note-1">
-            <p>A recurring theme in the posters is Jacob and Robert fighting each other. Here it takes an unexpected turn: Robert turns out to be far more dangerous than Jacob thought.</p>
-            <p>When I saw this hallway with its red carpet and marble walls, it felt very Vatican-coded, so we started from the idea that Robert was possessed.</p>
-          </div>
-          <div class="note-ctl"><button class="tl more" type="button" aria-expanded="false" aria-controls="note-1">Read the process</button></div>
-        </div>
-      </article>
-
-      <article class="pair" style="--sum:1.466">
-        <div class="duo">
-          <figure style="--ar:.666">
-            <button class="media" type="button" data-photo="0" aria-label="View my photo large"><img src="img/jr-1.jpg" alt="One comedian swings a guitar above his partner, who sits slumped by a fireplace in sunglasses." loading="lazy" decoding="async"></button>
-            <figcaption>My photo</figcaption>
-          </figure>
-          <figure style="--ar:.8">
-            <a class="media" href="https://www.instagram.com/p/DYg-CTboosw/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/post-ps-2.jpg" alt="Poster for the 5 June 2026 show, with graphics added by the designer." loading="lazy" decoding="async"></a>
-            <figcaption><a href="https://www.instagram.com/p/DYg-CTboosw/" target="_blank" rel="noopener">The poster, on <span class="nw">Instagram<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></figcaption>
-          </figure>
-        </div>
-        <div class="note">
-          <h3 class="tnum">5 June 2026 show</h3>
-          <div class="note-body" id="note-2">
-            <p>That day we had access to the Council Chamber, a historic meeting room inside the Amrâth hotel. The set was beautiful, but we couldn't move anything, so I had to find an interesting frame for the action to happen in.</p>
-            <p>I placed them under this lamp by the chimney so those elements would pair with the graphic design and bring a sense of symmetry to it.</p>
-          </div>
-          <div class="note-ctl"><button class="tl more" type="button" aria-expanded="false" aria-controls="note-2">Read the process</button></div>
-        </div>
-      </article>
-
-      <article class="pair" style="--sum:1.466">
-        <div class="duo">
-          <figure style="--ar:.666">
-            <button class="media" type="button" data-photo="1" aria-label="View my photo large"><img src="img/jr-2.jpg" alt="One comedian balances on a skate-park fence while the other stands below against a graffiti wall." loading="lazy" decoding="async"></button>
-            <figcaption>My photo</figcaption>
-          </figure>
-          <figure style="--ar:.8">
-            <a class="media" href="https://www.instagram.com/p/DXZfBxbCJtW/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/post-ps-4.jpg" alt="Poster for the 1 May 2026 show, with graphics added by the designer." loading="lazy" decoding="async"></a>
-            <figcaption><a href="https://www.instagram.com/p/DXZfBxbCJtW/" target="_blank" rel="noopener">The poster, on <span class="nw">Instagram<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></figcaption>
-          </figure>
-        </div>
-        <div class="note">
-          <h3 class="tnum">1 May 2026 show</h3>
-          <div class="note-body" id="note-3">
-            <p>Same idea here: using the elements around us to bring symmetry to the poster. I wanted Jacob doing dangerous things in the skate park and had him try a few ideas.</p>
-            <p>The vision was a politician trying to look cool skateboarding with the kids.</p>
-          </div>
-          <div class="note-ctl"><button class="tl more" type="button" aria-expanded="false" aria-controls="note-3">Read the process</button></div>
-        </div>
-      </article>
-
-      <article class="pair" style="--sum:1.229">
-        <div class="duo">
-          <figure style="--ar:.666">
-            <button class="media" type="button" data-photo="6" aria-label="View my photo large"><img src="img/jr-7.jpg" alt="In a red-carpeted corridor, one comedian hovers above the floor in shorts and a blazer while the other holds a cocktail." loading="lazy" decoding="async"></button>
-            <figcaption>My photo</figcaption>
-          </figure>
-          <figure style="--ar:.5625">
-            <a class="media" href="https://www.instagram.com/reel/Da-TYKeoVG0/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><video class="loop" data-src="img/post-ps-3.mp4" poster="img/post-ps-3.jpg" muted loop playsinline preload="none" aria-label="Animated poster for the 7 August 2026 show, with graphics added by the designer."></video></a>
-            <figcaption><a href="https://www.instagram.com/reel/Da-TYKeoVG0/" target="_blank" rel="noopener">The poster reel, on <span class="nw">Instagram<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></figcaption>
-          </figure>
-        </div>
-        <div class="note">
-          <h3 class="tnum">7 August 2026 show</h3>
-          <div class="note-body" id="note-4">
-            <p>These photos were taken the same day as the one for 3 July. This one is more lighthearted, and they used two of the images to make the post more eye-catching.</p>
-            <p>Its strong suit is definitely how well the colors of the set match the graphic design.</p>
-          </div>
-          <div class="note-ctl"><button class="tl more" type="button" aria-expanded="false" aria-controls="note-4">Read the process</button></div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="film" id="film-sec" aria-labelledby="film-h">
-    <video id="film" data-src="img/jr-loop.mp4" poster="img/jr-loop-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
-    <div class="film-in">
-      <div class="head">
-        <div>
-          <h2 id="film-h">Filming live comedy</h2>
-          <p class="facts">The JR Scheme &middot; Camera operator</p>
-        </div>
-        <p class="lede">I film full stand-up shows on my own camera. Clips from the footage go out on Instagram.</p>
+      <div class="row" style="--cols:0.625fr 1.6fr 0.625fr; --cols-m:0.625fr 1.6fr">
+        <a href="/concerts/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.625"><img src="/img/concert-2-sm.jpg" alt="Action Bronson raises his fist while rapping into the microphone." loading="lazy" decoding="async"></a><a href="/concerts/" tabindex="-1" aria-hidden="true" style="aspect-ratio:1.6"><img src="/img/concert-5-sm.jpg" alt="A singer stands in thick red smoke, one arm reaching toward the camera." loading="lazy" decoding="async"></a><a class="d" href="/concerts/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.625"><img src="/img/concert-3-sm.jpg" alt="A singer with closed eyes holds the microphone close in blue and violet light." loading="lazy" decoding="async"></a>
       </div>
-      <div class="film-foot">
-        <div class="clips">
-          <a class="reel" href="https://www.instagram.com/reel/DdyGW4EIfyI/" target="_blank" rel="noopener">
-            <span class="frame"><img src="img/post-vg-1.jpg" alt="" loading="lazy" decoding="async"></span>
-            <span class="cap"><span class="t">Stand-up <span class="nw">clip<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></span><span class="r">Sep 2026</span></span>
-          </a>
-          <a class="reel" href="https://www.instagram.com/reel/Dd3ENzZBNtD/" target="_blank" rel="noopener">
-            <span class="frame"><img src="img/post-vg-2.jpg" alt="" loading="lazy" decoding="async"></span>
-            <span class="cap"><span class="t">Heckler <span class="nw">clip<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></span><span class="r">Sep 2026</span></span>
-          </a>
-        </div>
-        <div class="film-ctl">
-          <p>Playing behind: The JR Scheme, live.</p>
-          <button class="tl" type="button" id="film-toggle"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><span>Pause the footage</span></button>
-        </div>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section class="sec live" id="live" aria-labelledby="live-h">
-    <div class="head">
+    <article class="door" aria-labelledby="d-comedy">
       <div>
-        <h2 id="live-h">Live photography</h2>
-        <p class="facts">Concerts &middot; Ongoing</p>
+        <h2 id="d-comedy"><a href="/comedy/">Stand-up comedy</a></h2>
+        <p class="facts">The JR Scheme &middot; Posters and live films</p>
+        <p class="say">I direct the poster shoots for a comedy night and film its full shows.</p>
+        <a class="tl" href="/comedy/">See the comedy work<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
       </div>
-      <div class="reveal">
-        <p class="lede">Shooting in low light is often challenging, but I use these constraints to capture the energy of the performer, as if they were in a zone of their own.</p>
-        <div class="reveal-rest" id="live-rest">
-          <p class="lede">I choose my angles in the moment, depending on who is in front of me and how I perceive them. It's later, during editing, that I can twist the light and colors and reveal what I pictured in my head the moment I took the shot.</p>
-        </div>
-        <button class="tl more-r" type="button" aria-expanded="false" aria-controls="live-rest">Read more</button>
+      <div class="row" style="--cols:0.666fr 0.8fr 1.778fr; --cols-m:0.666fr 0.8fr">
+        <a href="/comedy/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.666"><img src="/img/jr-5.jpg" alt="In a red-carpeted corridor, one comedian hovers above the other, who lies face down." loading="lazy" decoding="async"></a><a href="/comedy/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.8"><img src="/img/post-ps-1.jpg" alt="The poster made from that photo." loading="lazy" decoding="async"></a><a class="d" href="/comedy/" tabindex="-1" aria-hidden="true" style="aspect-ratio:1.778"><video class="loop" data-src="/img/jr-loop.mp4" poster="/img/jr-loop-poster.jpg" muted loop playsinline preload="none" aria-label="Footage from a live JR Scheme show."></video></a>
       </div>
-    </div>
-    <div class="wall-wrap"><div class="wall" id="wall"></div></div>
-    <p class="live-more"><a class="tl" href="https://romainfaureof44.myportfolio.com/work" target="_blank" rel="noopener">The full concert <span class="nw">portfolio<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></p>
-  </section>
+    </article>
 
-  <section class="sec" id="reels" aria-labelledby="reels-h">
-    <div class="head">
-      <div><h2 id="reels-h">Reels for clients</h2></div>
-      <p class="lede">Short videos for a visual agency and a student magazine. Each one opens on Instagram.</p>
-    </div>
-    <div class="clients">
-      <div class="client">
-        <h3>OnTap Visual Agency</h3>
-        <div class="reels">
-          <a class="reel" href="https://www.instagram.com/reel/DY2D3jWIvV8/" target="_blank" rel="noopener">
-            <span class="frame"><video class="loop" data-src="img/reel-ontap-1.mp4" poster="img/reel-ontap-1.jpg" muted loop playsinline preload="none" aria-label="A beer being poured from a bar tap."></video></span>
-            <span class="cap"><span class="t">Website <span class="nw">launch<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></span><span class="r">Camera, with two others &middot; May 2026</span></span>
-          </a>
-          <a class="reel" href="https://www.instagram.com/reel/Dcgcbsjq2L_/" target="_blank" rel="noopener">
-            <span class="frame"><video class="loop" data-src="img/reel-ontap-2.mp4" poster="img/reel-ontap-2.jpg" muted loop playsinline preload="none" aria-label="A woman answers interview questions on an Amsterdam street."></video></span>
-            <span class="cap"><span class="t">Brand identity <span class="nw">makeovers<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></span><span class="r">Camera &middot; Aug 2026</span></span>
-          </a>
-        </div>
+    <article class="door" aria-labelledby="d-reels">
+      <div>
+        <h2 id="d-reels"><a href="/reels/">Reels for brands</a></h2>
+        <p class="facts">OnTap Visual Agency &middot; Rostra Economica</p>
+        <p class="say">Short vertical videos for a visual agency and a student magazine.</p>
+        <a class="tl" href="/reels/">See the reels<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
       </div>
-      <div class="client">
-        <h3>Rostra Economica</h3>
-        <div class="reels">
-          <a class="reel" href="https://www.instagram.com/reel/DWwYjXUjCEV/" target="_blank" rel="noopener">
-            <span class="frame"><video class="loop" data-src="img/reel-rostra-1.mp4" poster="img/reel-rostra-1.jpg" muted loop playsinline preload="none" aria-label="A man on a red bridge by the water."></video></span>
-            <span class="cap"><span class="t">Chess tournament <span class="nw">promo<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></span><span class="r">Video &middot; Apr 2026</span></span>
-          </a>
-          <a class="reel" href="https://www.instagram.com/reel/DUVkhpUjMUE/" target="_blank" rel="noopener">
-            <span class="frame"><video class="loop" data-src="img/reel-rostra-2.mp4" poster="img/reel-rostra-2.jpg" muted loop playsinline preload="none" aria-label="Two editors talk at a table in a university hall."></video></span>
-            <span class="cap"><span class="t">Gabriel Zucman at the <span class="nw">UvA<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></span><span class="r">Video and photos &middot; Feb 2026</span></span>
-          </a>
-        </div>
-        <div class="albums" id="albums"></div>
+      <div class="row" style="--cols:1fr 1fr 1fr; --cols-m:1fr 1fr">
+        <a href="/reels/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.8"><video class="loop" data-src="/img/reel-ontap-1.mp4" poster="/img/reel-ontap-1.jpg" muted loop playsinline preload="none" aria-label="A beer being poured from a bar tap."></video></a><a href="/reels/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.8"><video class="loop" data-src="/img/reel-ontap-2.mp4" poster="/img/reel-ontap-2.jpg" muted loop playsinline preload="none" aria-label="A woman answers interview questions on an Amsterdam street."></video></a><a class="d" href="/reels/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.8"><video class="loop" data-src="/img/reel-rostra-1.mp4" poster="/img/reel-rostra-1.jpg" muted loop playsinline preload="none" aria-label="A man on a red bridge by the water."></video></a>
       </div>
-    </div>
-  </section>
+    </article>
+
+    <article class="door" aria-labelledby="d-events">
+      <div>
+        <h2 id="d-events"><a href="/events/">Events</a></h2>
+        <p class="facts">Rostra Economica &middot; Launches and a tournament</p>
+        <p class="say">Launch parties, award moments and a chess tournament, shot as they happened.</p>
+        <a class="tl" href="/events/">See the event photos<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </div>
+      <div class="row" style="--cols:1.5fr 0.667fr 1.5fr; --cols-m:1.5fr 0.667fr">
+        <a href="/events/" tabindex="-1" aria-hidden="true" style="aspect-ratio:1.5"><img src="/img/launch-d2-sm.jpg" alt="Guests raise their arms in a crowded basement bar at a magazine launch." loading="lazy" decoding="async"></a><a href="/events/" tabindex="-1" aria-hidden="true" style="aspect-ratio:.667"><img src="/img/chess-c8-sm.jpg" alt="A curly-haired player laughs with his arms folded beside the board." loading="lazy" decoding="async"></a><a class="d" href="/events/" tabindex="-1" aria-hidden="true" style="aspect-ratio:1.5"><img src="/img/chess-c2-sm.jpg" alt="Players laugh between moves at boards by the café window." loading="lazy" decoding="async"></a>
+      </div>
+    </article>
+  </div>
 
   <section class="sec contact" id="contact" aria-labelledby="contact-h">
-    <h2 class="sign" id="contact-h">Looking for a communication or marketing internship from February&nbsp;2027.</h2>
+    <h2 class="sign" id="contact-h">Want me at your show, event or shoot? Write to me.</h2>
     <div class="contact-grid">
       <div>
         <div class="mail-row">
-          <a class="mail" href="mailto:fauremedia@gmail.com">fauremedia@gmail.com</a>
+          <a class="mail" href="mailto:fauremedia@gmail.com?subject=Booking">fauremedia@gmail.com</a>
           <button class="tl" type="button" id="copy-mail">Copy address</button>
         </div>
-        <p class="mail-note">Write to me about an internship, a project or a question about the work above.</p>
+        <p class="mail-note">Tell me the date, the place and what you need, and I'll get back to you.</p>
       </div>
       <dl class="facts-list">
-        <dt>Studying</dt><dd>MSc Communication Science, Persuasive Communication, University of Amsterdam, <span class="nw tnum">2026&ndash;2027</span></dd>
+        <dt>Shoots</dt><dd>Concerts, stand-up comedy, events, short videos for brands</dd>
         <dt>Based in</dt><dd>Amsterdam</dd>
-        <dt>Languages</dt><dd>French (native), English (fluent)</dd>
-        <dt>CV</dt><dd><a href="files/Romain_Faure_CV_2026.pdf" target="_blank" rel="noopener">CV 2026, PDF</a></dd>
-        <dt>Elsewhere</dt><dd><a href="https://www.linkedin.com/in/romain-faure-77494a198" target="_blank" rel="noopener">LinkedIn</a><br><a href="https://www.instagram.com/romain_faure4_4/" target="_blank" rel="noopener">Instagram, @romain_faure4_4</a></dd>
+        <dt>Languages</dt><dd>English, French</dd>
+        <dt>Elsewhere</dt><dd><a href="https://www.instagram.com/romain_faure4_4/" target="_blank" rel="noopener">Instagram, @romain_faure4_4</a><br><a href="https://www.linkedin.com/in/romain-faure-77494a198" target="_blank" rel="noopener">LinkedIn</a></dd>
       </dl>
     </div>
   </section>
   </main>
 
   <footer>
-    <span>Romain Faure, Amsterdam</span>
+    <span class="foot-links"><span>Romain Faure, Amsterdam</span><a href="/concerts/">Concerts</a><a href="/comedy/">Comedy</a><a href="/reels/">Reels</a><a href="/events/">Events</a><a href="/internship/">For recruiters</a></span>
     <details>
       <summary>Privacy</summary>
       <p>This site sets no cookies and runs no analytics or tracking. It is hosted on GitHub Pages, which keeps standard technical logs such as IP addresses. Everything else, fonts included, loads from this site. Instagram links open Instagram, which has its own privacy policy.</p>
@@ -466,210 +128,7 @@ footer details p { margin: 10px 0 0; line-height: 1.55; }
   <div class="lb-cap" id="lb-cap"></div>
 </div>
 
-<script>
-const PHOTOS = [
-  { src: "img/jr-1.jpg", alt: "One comedian swings a guitar above his partner, who sits slumped by a fireplace in sunglasses." },
-  { src: "img/jr-2.jpg", alt: "One comedian balances on a skate-park fence while the other stands below against a graffiti wall." },
-  { src: "img/jr-3.jpg", alt: "A man in a suit puts on a helmet at the top of a skate ramp under a blue sky." },
-  { src: "img/jr-4.jpg", alt: "Two men in dark suits in a marble hall with stained-glass windows." },
-  { src: "img/jr-5.jpg", alt: "In a red-carpeted corridor, one comedian hovers in shorts and a blazer above the other, who lies face down." },
-  { src: "img/jr-6.jpg", alt: "On a skate ramp, one comedian lies flat in a helmet while the other stands at the top." },
-  { src: "img/jr-7.jpg", alt: "In a red-carpeted corridor, one comedian hovers above the floor in shorts and a blazer while the other holds a cocktail." }
-];
-
-const CONCERTS = [
-  { src: "img/concert-1.jpg", sm: "img/concert-1-sm.jpg", cap: "Holograph band, January 2026, Amsterdam", ar: 1.778, alt: "A five-piece band on a small stage under orange spotlights, the crowd in silhouette in the foreground." },
-  { src: "img/concert-2.jpg", sm: "img/concert-2-sm.jpg", cap: "Action Bronson, July 2026, Utrecht", ar: 0.625, alt: "A bearded rapper in a blue and orange New York basketball jersey raises his fist while rapping into the microphone." },
-  { src: "img/concert-3.jpg", sm: "img/concert-3-sm.jpg", cap: "Holograph band, January 2026, Amsterdam", ar: 0.625, alt: "A singer with closed eyes holds the microphone close, bathed in blue and violet light under a pale beam." },
-  { src: "img/concert-4.jpg", sm: "img/concert-4-sm.jpg", cap: "Holograph band, January 2026, Amsterdam", ar: 0.667, alt: "A singer crouches on a red-lit stage looking up, with a hand-drawn neon crown added above their head." },
-  { src: "img/concert-5.jpg", sm: "img/concert-5-sm.jpg", cap: "Holograph band, January 2026, Amsterdam", ar: 1.6, alt: "A singer in a black turtleneck stands in thick red smoke, one arm reaching toward the camera, a spotlight flaring behind." },
-  { src: "img/concert-6.jpg", sm: "img/concert-6-sm.jpg", cap: "Jessie Reyez, September 2025, Amsterdam", ar: 0.75, alt: "A singer with long curly hair in a pink top and denim shorts performs on a large stage beside a video screen." },
-  { src: "img/concert-7.jpg", sm: "img/concert-7-sm.jpg", cap: "Lambrini Girls, November 2025, Amsterdam", ar: 1.6, alt: "A singer in a black top points upward mid-song, a red-lit balcony blurred behind." }
-];
-
-/* Rostra event photos */
-const ALBUMS = [
-  { t: "Printed edition launches", text: "The launch parties of both magazines we designed and printed.", photos: [
-    { src: "img/launch-a1.jpg", sm: "img/launch-a1-th.jpg", alt: "Two editors hold up copies of the Amsterdam issue outside the launch venue." },
-    { src: "img/launch-a2.jpg", sm: "img/launch-a2-th.jpg", alt: "A smiling reader holds the Amsterdam issue of Rostra." },
-    { src: "img/launch-a3.jpg", sm: "img/launch-a3-th.jpg", alt: "A Best Article Award is handed over in front of a green plant wall." },
-    { src: "img/launch-d1.jpg", sm: "img/launch-d1-th.jpg", alt: "A stack of the Decomposition winter issue on a wooden table." },
-    { src: "img/launch-d2.jpg", sm: "img/launch-d2-th.jpg", alt: "Guests raise their arms in a crowded basement bar at the winter launch." },
-    { src: "img/launch-d3.jpg", sm: "img/launch-d3-th.jpg", alt: "A guest works on the magazine's crossword with a pen." },
-    { src: "img/launch-d4.jpg", sm: "img/launch-d4-th.jpg", alt: "Members of the editorial team wave to the crowd." },
-    { src: "img/launch-d5.jpg", sm: "img/launch-d5-th.jpg", alt: "A winner holds a red-framed Best Article Award next to the presenter." },
-    { src: "img/launch-d6.jpg", sm: "img/launch-d6-th.jpg", alt: "Guests smile as they follow the award ceremony." },
-    { src: "img/launch-d7.jpg", sm: "img/launch-d7-th.jpg", alt: "The presenter reveals a framed award at the bar." },
-    { src: "img/launch-x1.jpg", sm: "img/launch-x1-th.jpg", alt: "A guest drinks a beer straight at the camera under flash." }
-  ] },
-  { t: "Chess event", text: "Rostra's chess tournament at Café de Krater.", photos: [
-    { src: "img/chess-c1.jpg", sm: "img/chess-c1-th.jpg", alt: "Rows of players concentrate over chessboards along a long café table." },
-    { src: "img/chess-c2.jpg", sm: "img/chess-c2-th.jpg", alt: "Players laugh between moves at boards by the café window." },
-    { src: "img/chess-c3.jpg", sm: "img/chess-c3-th.jpg", alt: "Two players grin over a game while friends look on, balloons behind them." },
-    { src: "img/chess-c4.jpg", sm: "img/chess-c4-th.jpg", alt: "Two players shake hands across the board as a friend watches with a beer." },
-    { src: "img/chess-c5.jpg", sm: "img/chess-c5-th.jpg", alt: "A player in a striped sweater studies the board in soft window light." },
-    { src: "img/chess-c6.jpg", sm: "img/chess-c6-th.jpg", alt: "A player leans over his move, seen between two onlookers." },
-    { src: "img/chess-c7.jpg", sm: "img/chess-c7-th.jpg", alt: "A long row of players bent over chessboards under hanging mesh lamps in the evening." },
-    { src: "img/chess-c8.jpg", sm: "img/chess-c8-th.jpg", alt: "A curly-haired player laughs with his arms folded beside the board." },
-    { src: "img/chess-c9.jpg", sm: "img/chess-c9-th.jpg", alt: "Players line the window tables while onlookers crowd the café behind them." }
-  ] }
-];
-
-const $ = (s) => document.querySelector(s);
-const esc = (s) => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
-
-/* Process notes: the first lines show; hovering the shoot (or the button) reveals the rest */
-document.querySelectorAll(".pair").forEach(pair => {
-  const note = pair.querySelector(".note"), body = note.querySelector(".note-body"), btn = note.querySelector(".more");
-  let pinned = false;
-  const set = (open) => {
-    note.classList.toggle("open", open);
-    body.style.maxHeight = open ? body.scrollHeight + "px" : "";
-    btn.setAttribute("aria-expanded", open ? "true" : "false");
-    btn.textContent = open ? "Show less" : "Read the process";
-  };
-  const checkFit = () => note.classList.toggle("fits", body.scrollHeight <= body.clientHeight + 2 && !note.classList.contains("open"));
-  checkFit(); window.addEventListener("resize", checkFit);
-  btn.addEventListener("click", () => { pinned = !note.classList.contains("open"); set(pinned); });
-  pair.addEventListener("mouseenter", () => { if (canHover.matches && !note.classList.contains("fits")) set(true); });
-  pair.addEventListener("mouseleave", () => { if (canHover.matches && !pinned) set(false); });
-});
-
-/* Reels play continuously while on screen and pause when scrolled away (saves battery and data).
-   Video files only download when they come near the screen; until then the poster image shows. */
-const film = $("#film"), toggle = $("#film-toggle");
-let filmWanted = !reduceMotion;
-const vids = [...document.querySelectorAll("video.loop"), film];
-const load = (v) => { if (!v.getAttribute("src") && v.dataset.src) { v.src = v.dataset.src; v.preload = "auto"; } };
-const onScreen = new Set();
-const sync = (v) => {
-  const want = onScreen.has(v) && (v === film ? filmWanted : !reduceMotion);
-  if (want) { load(v); if (v.paused) v.play().catch(() => {}); } else if (!v.paused) v.pause();
-};
-if ("IntersectionObserver" in window) {
-  const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target); near.unobserve(e.target); } }), { rootMargin: "600px 0px" });
-  const seen = new IntersectionObserver(es => es.forEach(e => { e.isIntersecting ? onScreen.add(e.target) : onScreen.delete(e.target); sync(e.target); }), { threshold: .2 });
-  vids.forEach(v => { near.observe(v); seen.observe(v); });
-} else vids.forEach(v => { load(v); onScreen.add(v); sync(v); });
-const setToggle = () => {
-  const on = !film.paused;
-  toggle.querySelector("span").textContent = on ? "Pause the footage" : "Play the footage";
-  toggle.querySelector("use").setAttribute("href", on ? "#i-pause" : "#i-play");
-};
-film.addEventListener("play", setToggle); film.addEventListener("pause", setToggle); setToggle();
-toggle.addEventListener("click", () => { filmWanted = film.paused; if (filmWanted) { load(film); film.play().catch(() => {}); } else film.pause(); });
-
-/* About toggle in the phone header */
-const whoBtn = document.querySelector(".who-btn");
-whoBtn.addEventListener("click", () => {
-  const open = document.querySelector("header.top").classList.toggle("show-who");
-  whoBtn.setAttribute("aria-expanded", open ? "true" : "false");
-  whoBtn.textContent = open ? "Close" : "About";
-});
-
-/* Live photography text: the first sentence shows; hovering it (or the button) reveals the rest */
-document.querySelectorAll(".reveal").forEach(box => {
-  const rest = box.querySelector(".reveal-rest"), btn = box.querySelector(".more-r");
-  let pinned = false;
-  const set = (open) => {
-    box.classList.toggle("open", open);
-    rest.style.maxHeight = open ? rest.scrollHeight + "px" : "";
-    btn.setAttribute("aria-expanded", open ? "true" : "false");
-    btn.textContent = open ? "Show less" : "Read more";
-  };
-  btn.addEventListener("click", () => { pinned = !box.classList.contains("open"); set(pinned); });
-  box.addEventListener("mouseenter", () => { if (canHover.matches) set(true); });
-  box.addEventListener("mouseleave", () => { if (canHover.matches && !pinned) set(false); });
-});
-
-/* My photos open large */
-document.querySelectorAll("[data-photo]").forEach(b => b.addEventListener("click", () => openLB(+b.dataset.photo)));
-
-/* Rostra event photos */
-$("#albums").innerHTML = ALBUMS.map((a, k) =>
-  '<div class="album"><p class="album-h"><b>' + a.t + '</b><span class="tnum">' + a.photos.length + ' photos</span></p><div class="strip">' +
-  a.photos.slice(0, 6).map((ph, i) => '<button type="button" data-a="' + k + '" data-i="' + i + '" aria-label="' +
-    (i === 5 && a.photos.length > 6 ? 'View all ' + a.photos.length + ' photos from ' + a.t : 'View photo ' + (i + 1) + ' of ' + a.photos.length + ' from ' + a.t) +
-    '"><img src="' + ph.sm + '" alt="' + esc(ph.alt) + '" loading="lazy" decoding="async">' +
-    (i === 5 && a.photos.length > 6 ? '<span class="plus tnum" aria-hidden="true">+' + (a.photos.length - 5) + '</span>' : '') + '</button>').join("") +
-  '</div></div>').join("");
-document.querySelectorAll("#albums button").forEach(b => b.addEventListener("click", () => {
-  const a = ALBUMS[+b.dataset.a]; openLB(+b.dataset.i, a.photos);
-}));
-
-/* Concert wall: justified rows that keep each photo's shape */
-const wall = $("#wall");
-CONCERTS.forEach((p, i) => {
-  const b = document.createElement("button");
-  b.className = "shot"; b.type = "button"; b.dataset.ar = p.ar;
-  b.setAttribute("aria-label", "View concert photo " + (i + 1) + " large: " + p.alt);
-  b.innerHTML = '<img src="' + p.sm + '" alt="' + esc(p.alt) + '" loading="lazy" decoding="async">';
-  b.addEventListener("click", () => openLB(i, CONCERTS));
-  wall.appendChild(b);
-});
-function layoutWall() {
-  const W = wall.clientWidth - 1, gap = parseFloat(getComputedStyle(wall).columnGap) || 6;
-  const target = W < 520 ? 150 : W < 900 ? 220 : W < 1500 ? 300 : 360;
-  const place = (row, sum, last) => {
-    let h = (W - gap * (row.length - 1)) / sum;
-    if (last && h > target * 1.25) h = target;
-    row.forEach(el => { el.style.width = Math.floor(h * el.dataset.ar) + "px"; el.style.height = Math.floor(h) + "px"; });
-  };
-  const rowH = (n, sum) => (W - gap * (n - 1)) / sum;
-  let row = [], sum = 0;
-  [...wall.children].forEach(el => {
-    const ar = +el.dataset.ar;
-    if (row.length && (sum + ar) * target + gap * row.length >= W) {
-      if (Math.abs(rowH(row.length + 1, sum + ar) - target) < Math.abs(rowH(row.length, sum) - target)) {
-        row.push(el); place(row, sum + ar); row = []; sum = 0; return;
-      }
-      place(row, sum); row = []; sum = 0;
-    }
-    row.push(el); sum += ar;
-  });
-  if (row.length) place(row, sum, true);
-}
-layoutWall();
-if ("ResizeObserver" in window) new ResizeObserver(layoutWall).observe(wall); else window.addEventListener("resize", layoutWall);
-
-/* Contact */
-const copyBtn = $("#copy-mail");
-copyBtn.addEventListener("click", async () => {
-  try { await navigator.clipboard.writeText("fauremedia@gmail.com"); copyBtn.textContent = "Copied"; }
-  catch (e) { copyBtn.textContent = "Select the address to copy it"; }
-  setTimeout(() => { copyBtn.textContent = "Copy address"; }, 2400);
-});
-
-/* Lightbox */
-let lbIndex = 0, lastFocus = null, lbSet = PHOTOS;
-const lb = $("#lightbox");
-function showLB() {
-  const im = $("#lb-img");
-  if (im.getAttribute("src") !== lbSet[lbIndex].src) { im.classList.add("loading"); im.onload = im.onerror = () => im.classList.remove("loading"); }
-  im.src = lbSet[lbIndex].src; im.alt = lbSet[lbIndex].alt;
-  $("#lb-cap").textContent = lbSet[lbIndex].cap || "";
-}
-function openLB(i, set = PHOTOS) { lastFocus = document.activeElement; lbSet = set; lbIndex = i; showLB(); lb.classList.add("open"); document.documentElement.style.overflow = "hidden"; $("#lb-close").focus(); }
-function closeLB() { lb.classList.remove("open"); document.documentElement.style.overflow = ""; if (lastFocus) lastFocus.focus(); }
-function step(d) { lbIndex = (lbIndex + d + lbSet.length) % lbSet.length; showLB(); }
-$("#lb-close").addEventListener("click", closeLB);
-$("#lb-prev").addEventListener("click", () => step(-1));
-$("#lb-next").addEventListener("click", () => step(1));
-lb.addEventListener("click", e => { if (e.target === lb) closeLB(); });
-document.addEventListener("keydown", e => {
-  if (!lb.classList.contains("open")) return;
-  if (e.key === "Escape") closeLB();
-  else if (e.key === "ArrowRight") step(1);
-  else if (e.key === "ArrowLeft") step(-1);
-  else if (e.key === "Tab") {
-    const f = [$("#lb-close"), $("#lb-prev"), $("#lb-next")];
-    const i = f.indexOf(document.activeElement);
-    e.preventDefault();
-    f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
-  }
-});
-</script>
+<script src="/assets/data.js"></script>
+<script src="/assets/site.js"></script>
 </body>
 </html>

@@ -1,5 +1,22 @@
 # Romain Faure, Photo and Video Work
 
-Portfolio of Romain Faure, photographer and videographer in Amsterdam: client reels, poster shoots for The JR Scheme, stand-up comedy films, live photography and projects for Rostra Economica and OnTap Visual Agency.
+Portfolio of Romain Faure, photographer and videographer in Amsterdam.
 
-The site is a single static page (`index.html`) with its images and video loops in `img/`. It is served with GitHub Pages straight from the `main` branch; there is no build step.
+## Pages
+| URL | For |
+|---|---|
+| `/` | Home: one door to each kind of work |
+| `/concerts/` | Venues and artists booking a concert photographer |
+| `/comedy/` | Comedy nights: poster shoots and full-show films (The JR Scheme) |
+| `/reels/` | Brands: short videos for OnTap and Rostra |
+| `/events/` | Event organisers: Rostra launches and chess tournament |
+| `/internship/` | Recruiters: the original one-page internship version, kept as it was |
+
+Each page ends with its own contact block, and the email link opens with a matching subject line.
+
+## Files
+- `assets/site.css`, `assets/site.js`: shared by every page except `/internship/`, which keeps its own inline copy.
+- `assets/data.js`: photo sets (concert wall, event walls, poster photos).
+- `img/`, `fonts/`, `files/`: media, Archivo font, CV.
+
+All paths start with `/`, so the site must be served from the root of a domain (GitHub Pages user site or a custom domain). There is no build step. To preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
