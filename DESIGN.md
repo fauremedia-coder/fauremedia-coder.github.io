@@ -3,21 +3,21 @@
 Based on the Ramp style analysis by getdesign.md (https://getdesign.md/design-md/ramp), adapted to a portfolio. `/internship/` keeps its own older system, described in `internship/DESIGN.md`.
 
 ## Colour
-Palette: https://coolors.co/palette/780000-c1121f-fdf0d5-003049-669bbc
+Palette: https://coolors.co/palette/780000-c1121f-fdf0d5-003049-669bbc (its cream is replaced by an off-white)
 
 | Colour | Value | Job |
 |---|---|---|
 | Red | `#c1121f` | The main action only ("Email me", "Book a shoot"), with white text |
 | Deep red | `#780000` | The main button when hovered. Nothing else in the interface |
 | Navy | `#003049` | All main text, second buttons, footer |
-| Cream | `#fdf0d5` | Home hero, cards, contact band |
-| Blue | `#669bbc` | Small support: text selection, empty image slots. Never text on white or cream (contrast 3:1 or less) |
+| Off-white | `#f5f4f0` | Home hero, cards, contact band |
+| Blue | `#669bbc` | Small support: text selection, empty image slots. Never text on white or off-white (contrast 3:1 or less) |
 | White | `#ffffff` | Page background, so photos keep their own colours |
 
-Neutrals mixed from the palette: muted text `#4a6678`, lines `#e3d3b0`, cream hover `#f6e4bf`, navy hover `#0e4463`, muted text on navy `#a9c6d8`.
+Neutrals mixed from the palette: muted text `#4a6678`, lines `#dad8d1`, off-white hover `#e9e7e1`, navy hover `#0e4463`, muted text on navy `#a9c6d8`.
 
 Rules:
-- Balance: mostly white and cream, then navy, with red as the smallest part.
+- Balance: mostly white and off-white, then navy, with red as the smallest part.
 - Red means "contact me". No red headlines, icons or backgrounds.
 - Never put red on navy (contrast 2.2:1) or red next to blue.
 - One red button per section; the one beside it is navy or plain.
