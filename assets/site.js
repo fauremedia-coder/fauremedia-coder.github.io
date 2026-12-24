@@ -14,6 +14,21 @@
     if (e.key === "Escape" && links.classList.contains("open")) { setMenu(false); menu.focus(); }
   });
 
+  /* Message field: the typed text goes into the email the button opens */
+  const msg = $("#msg"), send = $("#msg-send");
+  if (msg) {
+    const mailto = send.getAttribute("href");
+    const sync = () => {
+      const text = msg.value.trim();
+      send.href = mailto + (text ? "&body=" + encodeURIComponent(text) : "");
+    };
+    msg.addEventListener("input", sync);
+    msg.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); sync(); send.click(); }
+    });
+    sync();
+  }
+
   /* Copy the email address */
   document.querySelectorAll("[data-copy]").forEach((b) => {
     const label = b.querySelector("span"), rest = label.textContent;

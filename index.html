@@ -44,9 +44,10 @@
     <h1 class="display" id="hero-h"><span class="line">I’m Romain Faure.</span> <span class="m line">One line about you goes here.</span></h1>
     <p class="lead">A second, shorter line: what you do and where.</p>
     <div class="mail">
-      <button class="copy" type="button" data-copy="fauremedia@gmail.com" aria-label="Copy email address fauremedia@gmail.com"><span aria-live="polite">fauremedia@gmail.com</span><svg aria-hidden="true"><use href="#i-copy"/></svg></button>
-      <a class="btn main-btn" href="mailto:fauremedia@gmail.com?subject=Hello%20Romain">Email me</a>
+      <input id="msg" type="text" placeholder="Write a message" aria-label="Your message to Romain" maxlength="1000" autocomplete="off" enterkeyhint="send">
+      <a class="btn main-btn" id="msg-send" href="mailto:fauremedia@gmail.com?subject=Hello%20Romain">Send email</a>
     </div>
+    <button class="copy" type="button" data-copy="fauremedia@gmail.com" aria-label="Copy email address fauremedia@gmail.com"><span aria-live="polite">fauremedia@gmail.com</span><svg aria-hidden="true"><use href="#i-copy"/></svg></button>
   </div>
 
   <div class="strip" id="strip" role="group" aria-roledescription="carousel" aria-label="Projects. Use the left and right arrow keys." tabindex="0"></div>

@@ -71,12 +71,13 @@ svg{display:block;flex:none;width:16px;height:16px;fill:none;stroke:currentColor
 .line{display:block;text-wrap:balance}
 .hero-text .lead{max-width:34em}
 .mail{display:flex;align-items:stretch;width:min(100%,528px);margin-top:12px;padding:4px;background:var(--white);border:1px solid var(--line);border-radius:var(--r-xl)}
-.mail .copy{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px 0 20px;border-radius:var(--r-lg);color:var(--muted);text-align:left}
-.mail .copy span{overflow-wrap:anywhere;line-height:20px}
-.mail .copy svg{margin-left:auto}
+.mail input{flex:1;min-width:0;min-height:52px;padding:0 16px 0 20px;border:0;border-radius:var(--r-lg);background:none;color:var(--navy);font:inherit}
+.mail input::placeholder{color:var(--muted);opacity:1}
+.mail input:focus-visible{outline-offset:-2px;border-radius:var(--r-md)}
+.copy{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:-12px;padding:0 12px;color:var(--muted);font-size:15px}
 .mail .btn{min-height:52px;border-radius:var(--r-md)}
-@media (hover:hover){.mail .copy:hover{color:var(--navy)}}
-@media (max-width:480px){.mail .copy{padding:0 8px 0 12px;font-size:15px}.mail .btn{padding:0 16px}}
+@media (hover:hover){.copy:hover{color:var(--navy)}}
+@media (max-width:480px){.mail input{padding:0 8px 0 12px}.mail .btn{padding:0 16px}}
 
 /* Sliding boxes. Sizes and positions are set by assets/site.js */
 .strip{position:relative;overflow:hidden;height:30.7vw;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
@@ -159,7 +160,6 @@ footer .wrap{padding-block:clamp(72px,8vw,128px) 40px}
 @media (max-width:360px){
   .name{font-size:17px}
   .nav .btn{padding:0 12px}
-  .mail .copy svg,.now div:has(#now-count){display:none}
-  .mail .copy{font-size:14px}
+  .now div:has(#now-count){display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
