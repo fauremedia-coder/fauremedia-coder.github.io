@@ -73,8 +73,6 @@ svg{display:block;flex:none;width:16px;height:16px;fill:none;stroke:currentColor
 .logo.fly{position:fixed;left:0;top:0;z-index:41;transform-origin:0 0;pointer-events:none}
 
 /* Hero: text first, then the sliding boxes, cut by the bottom of the screen */
-.off{background:var(--off);--bar:var(--off)}
-.hero{background:var(--off)}
 .hero-text{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;min-height:max(400px,calc(66svh - 72px));padding-block:40px 56px}
 .hero-text .display{max-width:19em}
 .line{display:block;text-wrap:balance}

@@ -10,9 +10,9 @@ Palette: https://coolors.co/palette/780000-c1121f-fdf0d5-003049-669bbc (its crea
 | Red | `#c1121f` | The main action only ("Email me", "Book a shoot"), with white text |
 | Deep red | `#780000` | The main button when hovered. Nothing else in the interface |
 | Navy | `#003049` | All main text, second buttons, footer |
-| Off-white | `#f5f4f0` | Home hero, cards, contact band |
+| Off-white | `#f5f4f0` | Cards, contact band, small labels |
 | Blue | `#669bbc` | Small support: text selection, empty image slots. Never text on white or off-white (contrast 3:1 or less) |
-| White | `#ffffff` | Page background, so photos keep their own colours |
+| White | `#ffffff` | Page background, home hero included, so photos keep their own colours |
 
 Neutrals mixed from the palette: muted text `#4a6678`, lines `#dad8d1`, off-white hover `#e9e7e1`, navy hover `#0e4463`, muted text on navy `#a9c6d8`.
 
