@@ -170,9 +170,6 @@ footer .wrap{padding-block:clamp(72px,8vw,128px) 40px}
   .nav .btn{padding:0 12px}
 }
 @media (max-width:360px){
-  .nav .btn{padding:0 9px}
-  .nav .wrap,.name{gap:6px}
-  .nav .end{gap:4px}
   .now div:has(#now-count){display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -7,7 +7,7 @@ Palette: https://coolors.co/palette/780000-c1121f-fdf0d5-003049-669bbc (its crea
 
 | Colour | Value | Job |
 |---|---|---|
-| Red | `#c1121f` | The main action only ("Email me", "Book a shoot"), with white text |
+| Red | `#c1121f` | The main action only ("Send email", "Book a shoot"), with white text |
 | Deep red | `#780000` | The main button when hovered. Nothing else in the interface |
 | Navy | `#003049` | All main text, second buttons, footer |
 | Off-white | `#f5f4f0` | Cards, contact band, small labels |
