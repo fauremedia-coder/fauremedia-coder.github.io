@@ -16,7 +16,7 @@ Each page ends with its own contact block, and the email link opens with a match
 
 ## Files
 - `assets/site.css`, `assets/site.js`: shared by every page except `/internship/`, which keeps its own inline copy.
-- `assets/data.js`: photo sets (concert wall, event walls, poster photos).
-- `img/`, `fonts/`, `files/`: media, Archivo font, CV.
+- `assets/data.js`: the projects shown in the sliding boxes on the home page.
+- `img/`, `fonts/`, `files/`: media, Inter (site) and Archivo (`/internship/`) fonts, CV.
 
 All paths start with `/`, so the site must be served from the root of a domain (GitHub Pages user site or a custom domain). There is no build step. To preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000.

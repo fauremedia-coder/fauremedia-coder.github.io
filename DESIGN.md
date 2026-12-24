@@ -1,45 +1,30 @@
-# Design system (redesign branch)
+# Design system (full site)
 
-## Palette
-One warm black ground for the whole page, so the photos carry the colour.
+Based on the Ramp style analysis by getdesign.md (https://getdesign.md/design-md/ramp), adapted to a portfolio. `/internship/` keeps its own older system, described in `internship/DESIGN.md`.
 
+## Colour
 | Role | Value | Use |
 |---|---|---|
-| Canvas | `#0E0D0C` | Page background, everywhere |
-| Raised | `#181614` | Image placeholders while loading |
-| Text | `#ECE8E1` | Headings, body, links |
-| Muted | `#A29C93` | Facts lines, captions, process notes (7:1 on canvas) |
-| Line | `#2C2A27` | The one hairline above the contact details |
-| Accent | `#E9B44C` | Interaction only: focus ring, text selection, hovered link underline |
+| Lime | `#e4f222` | Main action only: "Email me", "Book a shoot" |
+| Ink | `#0c0a08` | Headlines, text |
+| Muted | `#62615f` | Second half of headlines, supporting text (a little darker than the source, for contrast on stone) |
+| White | `#ffffff` | Page background |
+| Stone | `#f4f2f0` | Home hero, cards, contact band |
+| Lines | `#d2cecb`, `#dfdddb` | Hairlines and card outlines |
+| Charcoal | `#1a1919` | Second action, footer |
 
-No accent in static content. Link underlines rest at `#55504A` and turn amber on hover.
+Never use lime for text, icons or large areas. The tan, sage, clay and blue-grey fills only mark empty image slots.
 
 ## Type
-- Archivo (variable), hosted with the site in `fonts/` (SIL Open Font License). Latin and Latin Extended files; latin is preloaded.
-- Section titles: 26–38px, weight 620, width 104, tracking -0.02em, balanced.
-- Body: 16.5px / 1.62. Facts and captions: 13.5–14.5px, muted.
-- Contact statement: 32–66px, weight 560, tracking -0.028em.
-- Dates use tabular numerals.
+Inter, regular weight only, hosted in `fonts/`. Emphasis comes from size and from the two-tone headline: first clause in ink, the rest in muted.
+Sizes: 64 display, 48 section, 28 subsection, 20 card title, 18 lead, 16 body, 14 to 15 small. Large sizes shrink on phones.
 
-## Layout
-- Max width 1320–1640px (86vw), side padding 18–48px.
-- Section head: title and facts in the left third, one short paragraph in the right two thirds. The header uses the same columns.
-- Space between sections: 96–168px. No rules, no numbers, no containers.
-- Poster pairs: photo and poster at equal height, sized to the viewport, process note beside them. On phones the pair becomes a swipe row with the note below.
+## Shape and space
+Radii: 6 buttons, 8 large button, 12 cards and media. The sliding boxes have square corners and touch each other. No shadows. 128px between sections, 64px side margins, 1440px maximum width.
 
-## Components
-- Text link / text button (`.tl`): underlined text, one SVG arrow icon set (stroke 1.7).
-- Reel: 4:5 frame, caption below (title with arrow, role and date).
-- Process note: label, first four lines faded, the rest on hover (desktop) or on "Read the process".
-- Album strip: six square thumbnails, the last one shows "+N"; all open the lightbox.
-
-## Motion
-- Reels and the animated poster play continuously while on screen and pause off screen. Video files download only when near the screen. The background film keeps its pause button. Nothing autoplays with reduced motion on.
-- One authored moment: text opening on hover (process notes, live photography text), 0.55s, exponential ease-out.
-- Hover on images: slight brightening only.
-
-## Phones
-- Header shows the name, "About" (opens the intro) and the internship link. The poster section paragraph moves below the first photo and poster.
-
-## Sharing
-- Share image `img/og.jpg` (1200×630, first photo and poster), Open Graph tags, `favicon.svg`.
+## Sliding boxes (home)
+- The row alternates horizontal (3:2) and vertical (4:5) boxes. Centre and both sides show one project; the outer edges show the previous and next projects.
+- One step moves two boxes and brings the next project to the centre.
+- They move every 5 seconds, pause on hover, and stop once the visitor uses them. Arrows, arrow keys, swipe and clicking a side box all work. No automatic movement with reduced motion on.
+- The boxes start low, so the visitor scrolls to see them in full.
+- Projects are listed in `assets/data.js`.

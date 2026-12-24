@@ -24,6 +24,7 @@ A second version for people booking photo and video shoots is planned later. Kee
 # Full portfolio (branch `full-site`)
 The recruiter version now lives at `/internship/`. The full site is for people booking shoots, with one page per kind of work so Romain can send a venue or a client the exact page they need. It will move to Romain's own domain.
 
-- Home: short statement, then a door to each page (title, facts, one line, three images).
-- Pages: Concerts, Comedy, Reels, Events. Each opens with the same head (title and facts left, paragraph right) and ends with a contact block written for that audience.
-- Same principles as above: work first, no invented claims, same design system (DESIGN.md).
+- Home: Romain first (statement, email), then the sliding project boxes, an about section, and a card for each work page.
+- Pages: Concerts, Comedy, Reels, Events share one layout: title, main image, projects as one horizontal and two vertical images, contact.
+- No invented claims. Design system: DESIGN.md.
+- Status, December 2026: empty template. Texts and images are placeholders; the previous content is in commit 7dc8072.
