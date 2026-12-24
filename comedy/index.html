@@ -7,7 +7,7 @@
 <meta name="description" content="Comedy by Romain Faure, photographer and videographer in Amsterdam.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://fauremedia-coder.github.io/comedy/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fauremedia-coder.github.io/comedy/">
 <meta property="og:title" content="Comedy, Romain Faure">
@@ -16,6 +16,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script>
+/* Opening: only when someone arrives from outside, not on reloads, inner links or with reduced motion */
+{ const n = performance.getEntriesByType("navigation")[0], d = document.documentElement;
+  if (!location.hash && (!n || n.type === "navigate") && !document.referrer.startsWith(location.origin + "/") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    d.style.setProperty("--cover", document.querySelector('meta[name="theme-color"]').content);
+    d.classList.add("intro");
+  } }
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +36,7 @@
 </svg>
 <header class="nav">
   <div class="wrap">
-    <a class="name" href="/">Romain Faure</a>
+    <a class="name" href="/"><svg class="logo" id="logo" viewBox="0 0 100 100" aria-hidden="true"><clipPath id="logo-cut"><path d="M-9-9H97V109H-9Z"/></clipPath><g clip-path="url(#logo-cut)"><path pathLength="1" d="M104 90H12V36A18 18 0 0 1 48 36V45.3A7 7 0 0 0 60.6 49.5L90 11"/><path class="bar" pathLength="1" d="M55 90V66"/></g></svg><span>Romain Faure</span></a>
     <nav class="links" id="links" aria-label="Pages"><a href="/#about">About</a><a href="/concerts/">Concerts</a><a href="/comedy/" aria-current="page">Comedy</a><a href="/reels/">Reels</a><a href="/events/">Events</a></nav>
     <div class="end">
       <a class="btn soft-link" href="https://www.instagram.com/romain_faure4_4/" target="_blank" rel="noopener">Instagram</a>

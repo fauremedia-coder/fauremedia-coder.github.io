@@ -45,8 +45,10 @@ svg{display:block;flex:none;width:16px;height:16px;fill:none;stroke:currentColor
 
 /* Navigation */
 .nav{position:sticky;top:0;z-index:20;background:var(--bar,var(--white))}
-.nav .wrap{display:flex;align-items:center;gap:32px;height:72px}
-.name{font-size:20px;letter-spacing:-.015em;white-space:nowrap}
+.nav .wrap{display:flex;align-items:center;gap:clamp(20px,2.6vw,32px);height:72px}
+.name{display:inline-flex;align-items:center;gap:11px;font-size:20px;letter-spacing:-.015em;white-space:nowrap}
+.logo{width:30px;height:30px;stroke-width:14;stroke-linejoin:miter}
+.logo .bar{stroke-linecap:butt}
 .links{display:flex;gap:4px;font-size:15px}
 .links a{padding:10px 12px;border-radius:var(--r-sm)}
 .links a[aria-current]{color:var(--muted)}
@@ -62,6 +64,13 @@ svg{display:block;flex:none;width:16px;height:16px;fill:none;stroke:currentColor
   .nav .end .soft-link{display:none}
   .menu{display:inline-flex;background:var(--navy);color:#fff}
 }
+
+/* Opening: a cover in the page colour, the logo draws on it, then moves to its place in the bar.
+   site.js takes over from the class; if it never runs, the cover leaves by itself. */
+.intro body::before,.cover{content:"";position:fixed;inset:0;z-index:40;background:var(--cover);pointer-events:none}
+.intro body::before{animation:uncover .3s 2.5s forwards}
+@keyframes uncover{to{opacity:0;visibility:hidden}}
+.logo.fly{position:fixed;left:0;top:0;z-index:41;transform-origin:0 0;pointer-events:none}
 
 /* Hero: text first, then the sliding boxes, cut by the bottom of the screen */
 .off{background:var(--off);--bar:var(--off)}
@@ -157,9 +166,15 @@ footer .wrap{padding-block:clamp(72px,8vw,128px) 40px}
   .trio{grid-template-columns:1fr 1fr;gap:12px}
   .trio .h{grid-column:1/-1;order:-1}
 }
-@media (max-width:360px){
-  .name{font-size:17px}
+@media (max-width:420px){
+  .name{font-size:17px;gap:8px}
+  .logo:not(.fly){width:26px;height:26px}
   .nav .btn{padding:0 12px}
+}
+@media (max-width:360px){
+  .nav .btn{padding:0 9px}
+  .nav .wrap,.name{gap:6px}
+  .nav .end{gap:4px}
   .now div:has(#now-count){display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

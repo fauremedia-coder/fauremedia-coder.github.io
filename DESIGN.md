@@ -23,6 +23,15 @@ Rules:
 - One red button per section; the one beside it is navy or plain.
 - Photos bring the other colours. The coloured fills in empty image slots disappear once real images are in.
 
+## Logo
+"One line, square bar": the F lies on its back as a square ground, the R is one round line that rises, drops, turns just above the F's short bar and climbs in a straight line. It stands for learning through trial and error.
+- One colour only: navy on white or off-white, white on navy. Never red, because red means "contact me".
+- 30px beside the name (26px on phones up to 420px wide), 11px gap. It is inline in each page's header, so change it in all five.
+- `icon.svg` (browser tab) is the same logo without the F's bottom bar, white on a navy tile, because the full logo gets crowded at 16px.
+
+### Opening
+The logo draws in the middle of the screen, then moves to its place in the bar (1.9 seconds, in `assets/site.js`). It plays when someone arrives from outside the site, on any page except `/internship/`. It doesn't play on reloads, links between pages, `#` links or with reduced motion on. Any click, key or scroll skips it. Nothing is stored in the visitor's browser.
+
 ## Type
 Inter, regular weight only, hosted in `fonts/`. Emphasis comes from size and from the two-tone headline: first clause in navy, the rest in muted.
 Sizes: 64 display, 48 section, 28 subsection, 20 card title, 18 lead, 16 body, 14 to 15 small. Large sizes shrink on phones.

@@ -1,6 +1,52 @@
 (() => {
   const $ = (s) => document.querySelector(s);
 
+  /* Opening: the line rises, drops, waits at the low point and takes off (about 1.9 s).
+     The first click, key or scroll skips it. */
+  const root = document.documentElement;
+  if (root.classList.contains("intro")) {
+    const logo = $("#logo"), at = logo.getBoundingClientRect();
+    const W = root.clientWidth, H = innerHeight, size = Math.min(W * 0.42, H * 0.42, 240);
+    const cover = document.createElement("div"), fly = logo.cloneNode(true);
+    cover.className = "cover";
+    fly.removeAttribute("id");
+    /* Its own mask: the one in the bar is hidden with the logo */
+    fly.querySelector("clipPath").id = "fly-cut";
+    fly.querySelector("g").setAttribute("clip-path", "url(#fly-cut)");
+    fly.classList.add("fly");
+    fly.style.width = fly.style.height = size + "px";
+    document.body.append(cover, fly);
+    logo.style.visibility = "hidden";
+    root.classList.remove("intro");
+
+    const all = [], run = (el, frames, o) => { const a = el.animate(frames, { fill: "both", ...o }); all.push(a); return a; };
+    const [line, bar] = fly.querySelectorAll("g path"), out = "cubic-bezier(.16,1,.3,1)";
+    line.style.strokeDasharray = bar.style.strokeDasharray = "1 2";
+    run(line, [
+      { offset: 0, strokeDashoffset: 1, easing: "cubic-bezier(.3,0,.3,1)" },
+      { offset: 0.467, strokeDashoffset: 0.34, easing: "cubic-bezier(.4,0,.5,1)" },
+      { offset: 0.65, strokeDashoffset: 0.174 },
+      { offset: 0.715, strokeDashoffset: 0.166, easing: "cubic-bezier(.75,0,.5,1)" },
+      { offset: 1, strokeDashoffset: 0 }
+    ], { duration: 1370 });
+    run(bar, [{ strokeDashoffset: 1, opacity: 0 }, { offset: 0.01, opacity: 1 }, { strokeDashoffset: 0, opacity: 1 }], { delay: 460, duration: 200, easing: "cubic-bezier(.3,0,.3,1)" });
+    const go = 1440, mid = `translate(${(W - size) / 2}px,${(H - size) / 2}px)`;
+    const move = run(fly, [{ transform: mid + " scale(1)" }, { transform: `translate(${at.left}px,${at.top}px) scale(${at.width / size})` }], { delay: go, duration: 480, easing: "cubic-bezier(.77,0,.175,1)" });
+    run(cover, [{ opacity: 1 }, { opacity: 0 }], { delay: go + 160, duration: 340, easing: "ease" });
+    run($(".name span"), [{ opacity: 0, transform: "translateX(-8px)" }, { opacity: 1, transform: "none" }], { delay: go + 330, duration: 260, easing: out });
+    run($("main"), [{ transform: "translateY(12px)" }, { transform: "none" }], { delay: go + 160, duration: 500, easing: out });
+
+    const skipOn = ["pointerdown", "keydown", "wheel", "touchmove", "resize"];
+    const skip = () => all.forEach((a) => a.finish());
+    skipOn.forEach((e) => addEventListener(e, skip, { passive: true }));
+    move.finished.then(() => { logo.style.visibility = ""; fly.remove(); });
+    Promise.all(all.map((a) => a.finished)).then(() => {
+      cover.remove();
+      all.forEach((a) => a.cancel());
+      skipOn.forEach((e) => removeEventListener(e, skip));
+    });
+  }
+
   /* Phone menu */
   const menu = $(".menu"), links = $("#links");
   const setMenu = (open) => {

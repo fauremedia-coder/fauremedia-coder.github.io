@@ -16,6 +16,7 @@ Each page ends with its own contact block, and the email link opens with a match
 
 ## Files
 - `assets/site.css`, `assets/site.js`: shared by every page except `/internship/`, which keeps its own inline copy.
+- `icon.svg`: browser tab icon. `/internship/` keeps the older `favicon.svg`.
 - `assets/data.js`: the projects shown in the sliding boxes on the home page.
 - `img/`, `fonts/`, `files/`: media, Inter (site) and Archivo (`/internship/`) fonts, CV.
 
